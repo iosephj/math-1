@@ -47,16 +47,25 @@ Tener aprobadas todas las alternancias y todas las pruebas. En detalle:
 
 - [6. Geometría y medidas](06_geometria.html) <br><div class="grey3 size80">&emsp; Tarea Alternancia 6: Ejercicios de los temas 1 al 3.<br>&emsp; Tarea de alternancia 7: Ejercicios de los puntos 5 (Área y perímetro de rectángulos y triángulos) y 6 (Área de figuras circulares). No tienen autocorrección.<br><br></div>
 
-- [7. Estadística y razonamiento](07_estadistica.html) <br><div class="grey3 size80">&emsp; Tarea Alternancia 8: Ejercicios de los temas 1 y 2. No tienen autocorrección.<br><br></div>
+- [7. Estadística y razonamiento](07_estadistica.html) <br><div class="grey3 ize80">&emsp; Tarea Alternancia 8: Ejercicios de los temas 1 y 2. No tienen autocorrección.<br><br></div>
 
+---
 
-<span hidden>Fin archivo</span>
+**Ejemplos de pruebas:**
 
-<br>
+Para ver ejemplos de las pruebas y los temas que tocan haz clik en cada una. 
+
+- **[Prueba 1:](../e/2026/1_61_full.html)** Practicar con ejercicios de la guía 1 de "Números naturales" especialmente operaciones, la propiedad distributiva y divisibilidad.
+- **[Prueba 2:](../e/2026/2_61_full.html)** Practicar con ejercicios de la guía 3 de "Números racionales" especialmente la fracción como medida, orden de los números racionales, la fracción como proporción, convertir una fracción a número decimal y al revés.
+- **[Prueba 3:](../e/2026/3_61_full.html)** Practicar con ejercicios de la guía 5 de "Porcentajes y regla de 3 simple" especialmente el porcentaje como fracción, calcular un porcentaje usando fracciones. Aunque esto no está en la guía estudiar y practicar regla de 3 simple aplicada a porcentajes.
+- **[Prueba 4:](../e/2026/4_61.html)** Practicar con ejercicios de la guía 5 de "Geometría" especialemente los siguientes títulos: perímetro, práctica con triángulos y círculos, área y perímetro de rectángulos y triángulos, área de figuras circulares. 
+
 
 ---
 
 **Verifica** tu avance [aquí](https://script.google.com/macros/s/AKfycbyvHb0UdlvLyjDOfbcyq1EIbvj0KpIKTzec9dcPJwlIu34WPe4EptGnaYw7xaRJ4naX4Q/exec) poniendo como clave tu DNI.
+
+<span hidden>Fin archivo</span>
 
 <!-- HTML style definitions -->
 <style>

@@ -294,6 +294,16 @@ En todos los cálculos usa $\pi = 3,14$.
 :::
 
 
+
+
+
+
+
+
+
+
+
+
 <!-- *** GUIDE END *** -->
 
 
